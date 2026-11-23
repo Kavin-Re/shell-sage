@@ -1,9 +1,8 @@
 # ShellSage
 
 > **Archived 2026-11-23.** Why: it is off the theme of the rest of this account (hardware and hardware
-> security), and almost all of its code arrived in one change on 2026-11-19. It still works as described
-> below for anyone who wants it, under its MIT licence; it is not maintained, and the roadmap below is not
-> scheduled.
+> security). It still works as described below for anyone who wants it, under its MIT licence; it is not
+> maintained, and the roadmap below is not scheduled.
 
 **Plain English in, shell command out, with a deterministic risk engine between the model and your shell. Runs entirely on your machine via [Ollama](https://ollama.com).**
 
